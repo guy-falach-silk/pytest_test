@@ -10,9 +10,3 @@ def test_basic_pass():
 @pytest.mark.skip(reason="demo skip — shows SKIPPED status on the dashboard")
 def test_demo_skip():
     pass
-
-
-def test_demo_intentional_fail():
-    # Deliberate failure to confirm the dashboard renders a FAILED step (with the
-    # assertion text in the step message). Remove once you've seen it go red.
-    assert 1 == 2, "intentional failure to verify FAILED status renders"
