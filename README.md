@@ -10,8 +10,9 @@ tests/integration/pytest/
   test_demo.py       # a basic pass + a skip, to show multiple dashboard states
 ```
 
-`pytest_integration.feature` is a local copy of the BDD (mirrors
-`bdds:pytest_integration/pytest_integration.feature`) for direct knafe runs.
+This repo is purely a `--test_source` target — the suite only. The BDD is
+generic and lives once in the bdds repo
+(`bdds:pytest_integration/pytest_integration.feature`); it is NOT copied here.
 
 ## Run it via the wrapper
 
